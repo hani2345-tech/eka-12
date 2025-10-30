@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SMK BISA</title>
+
+  <!-- TAILWIND CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- SWIPER CSS -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css" />
+
+  <style>
+
+    body {
+       background: 
+        linear-gradient(rgba(255, 255, 255, 0.8), rgba(255, 255, 255, 0.8)),
+        url('background.png') center/cover no-repeat fixed;
+      font-family: 'Inter', sans-serif;
+      color: #1f2937;
+      overflow-x: hidden;
+    }
+
+    .judul-wrapper{
+  position: relative;
+  overflow: hidden;
+  width: 100%;
+  /* JANGAN pakai height tetap */
+  padding-block: 1.25rem;        /* ruang vertikal */
+  margin-bottom: 2.5rem;
+  background: rgba(37,99,235,.35);
+  backdrop-filter: blur(10px);
+  border-radius: 1rem;
+  box-shadow: 0 6px 30px rgba(0,0,0,.25);
+  display: flex;                 /* biar teks center vertikal */
+  align-items: center;
+}
+
+/* kalau tetap mau bar-nya tinggi, pakai min-height */
+@media (min-width: 640px){
+  .judul-wrapper{ min-height: 120px; }
+}
+
+.judul-bergerak{
+  display: inline-block;
+  white-space: nowrap;
+  animation: jalan 28s linear infinite, fadeIn 800ms ease-out both;
+}
+
+@keyframes jalan{
+  0%   { transform: translateX(100%); }
+  100% { transform: translateX(-100%); }
+}
+@keyframes fadeIn{
+  from { opacity: 0; filter: blur(8px); }
+  to   { opacity: 1; filter: blur(0); }
+}
+
+/* Huruf BESAR & responsif, proporsional dengan kotak */
+h1{
+  color: #fff;
+  font-weight: 900;
+  line-height: 1.15;
+  letter-spacing: 1.5px;
+  margin: 0;
+  text-shadow: 0 5px 25px rgba(0, 0, 0, 0.7);
+  font-size: clamp(10rem, 10vw, 10rem);
+}
+
+   .swiper-slide {
+      background: rgba(37, 99, 235, 0.25); /* putih transparan */
+      backdrop-filter: blur(12px);           /* efek kaca buram */
+      border-radius: 1rem;
+      border: 1px solid rgba(255, 255, 255, 0.4);
+      box-shadow: 0 8px 30px rgba(0, 0, 0, 0.2);
+      transition: transform 0.3s ease, background 0.3s ease;
+    }
+
+    .swiper-slide:hover {
+      transform: translateY(-8px);
+      background: rgba(37, 99, 235, 0.4); /* lebih terang saat hover */
+      box-shadow: 0 12px 40px rgba(37, 99, 235, 0.4);ah saat hover */
+    }
+
+    .swiper-slide img {
+      border-radius: 1rem;
+    }
+
+    .swiper-button-next,
+    .swiper-button-prev {
+      color: #2563eb; /* Tailwind blue-600 */
+      font-weight: bold;
+      transform: scale(1.5);
+      transition: color 0.3s;
+    }
+
+    .swiper-button-next:hover,
+    .swiper-button-prev:hover {
+      color: #1d4ed8; /* Tailwind blue-700 */
+    }
+  </style>
+</head>
+<body class="bg-gray-100 py-10 px-4">
+
+ <div class="judul-wrapper">
+  <div class="judul-bergerak">
+    <h1>
+      💻 Tech Up Your Future with <span class="text-yellow-300">SMK TKJ!</span> —
+      Empowering Young Technicians for a Digital World ✨ <span class="text-yellow-400">SMK BISA!</span> 🚀
+    </h1>
+  </div>
+</div>
+
+  <div class="swiper mySwiper max-w-7xl mx-auto">
+    <div class="swiper-wrapper">
+
+      <!-- Slide 1 -->
+      <div class="swiper-slide bg-white rounded-3xl p-6 shadow-lg w-[350px] h-[500px] flex flex-col justify-between">
+        <a href="https://hani2345-tech.github.io/eka-11/" target="_blank">
+          <img src="foto 1.png" alt="Mondok Aja" class="w-full h-[360px] object-cover mb-4" />
+          <p class="text-center text-xl font-bold text-gray-800 hover:text-blue-600">“Type with Mind, Speak with Heart, Connect with Tech!”</p>
+        </a>
+      </div>
+
+      <!-- Slide 2 -->
+      <div class="swiper-slide bg-white rounded-3xl p-6 shadow-lg w-[350px] h-[500px] flex flex-col justify-between">
+        <a href="https://hani2345-tech.github.io/eka-55/" target="_blank">
+          <img src="foto 2.png" alt="Metaverse" class="w-full h-[360px] object-cover mb-4" />
+          <p class="text-center text-xl font-bold text-gray-800 hover:text-blue-600">"Design Your Ideas, Color Your World!"</p>
+        </a>
+      </div>
+
+      <!-- Slide 3 -->
+      <div class="swiper-slide bg-white rounded-3xl p-6 shadow-lg w-[350px] h-[500px] flex flex-col justify-between">
+        <a href="https://hani2345-tech.github.io/eka-44/" target="_blank">
+          <img src="foto 3.jpg" alt="Kelas Desain" class="w-full h-[360px] object-cover mb-4" />
+          <p class="text-center text-xl font-bold text-gray-800 hover:text-blue-600">“Plug, Connect, Explore!”</p>
+        </a>
+      </div>
+
+      <!-- Slide 4 -->
+      <div class="swiper-slide bg-white rounded-3xl p-6 shadow-lg w-[350px] h-[500px] flex flex-col justify-between">
+        <a href="https://hani2345-tech.github.io/eka-77/" target="_blank">
+          <img src="foto 4.png" alt="Santri Ngaos" class="w-full h-[360px] object-cover mb-4" />
+          <p class="text-center text-xl font-bold text-gray-800 hover:text-blue-600">“Code Your Logic, Build Your Future!”</p>
+        </a>
+      </div>
+
+       <!-- Slide 5-->
+      <div class="swiper-slide bg-white rounded-3xl p-6 shadow-lg w-[350px] h-[500px] flex flex-col justify-between">
+        <a href="https://hani2345-tech.github.io/eka-88/" target="_blank">
+          <img src="foto 5.jpg" alt="Santri Ngaos" class="w-full h-[360px] object-cover mb-4" />
+          <p class="text-center text-xl font-bold text-gray-800 hover:text-blue-600">“Connect the World, One Network at a Time!”</p>
+        </a>
+      </div>
+
+       <!-- Slide 6-->
+      <div class="swiper-slide bg-white rounded-3xl p-6 shadow-lg w-[350px] h-[500px] flex flex-col justify-between">
+        <a href="https://hani2345-tech.github.io/eka-99/" target="_blank">
+          <img src="foto 6.jpg" alt="Santri Ngaos" class="w-full h-[360px] object-cover mb-4" />
+          <p class="text-center text-xl font-bold text-gray-800 hover:text-blue-600">“Achieve More, Inspire All!”</p>
+        </a>
+      </div>
+
+       <!-- Slide 7-->
+      <div class="swiper-slide bg-white rounded-3xl p-6 shadow-lg w-[350px] h-[500px] flex flex-col justify-between">
+        <a href="https://hani2345-tech.github.io/eka-10/" target="_blank">
+          <img src="foto 7.jpg" alt="Santri Ngaos" class="w-full h-[360px] object-cover mb-4" />
+          <p class="text-center text-xl font-bold text-gray-800 hover:text-blue-600">“Build, Fix, and Innovate!”</p>
+        </a>
+      </div>
+    </div>
+
+    <!-- Navigasi -->
+    <div class="flex justify-between items-center mt-6 px-10">
+      <div class="swiper-button-prev"></div>
+      <div class="swiper-button-next"></div>
+    </div>
+  </div>
+
+  <!-- SWIPER SCRIPT -->
+  <script src="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.js"></script>
+  <script>
+    const swiper = new Swiper(".mySwiper", {
+      slidesPerView: 1,
+      spaceBetween: 30,
+      navigation: {
+        nextEl: ".swiper-button-next",
+        prevEl: ".swiper-button-prev"
+      },
+      breakpoints: {
+        640: { slidesPerView: 1 },
+        768: { slidesPerView: 2 },
+        1024: { slidesPerView: 3 },
+        1280: { slidesPerView: 4 }
+      }
+    });
+  </script>
+
+</body>
+</html>
